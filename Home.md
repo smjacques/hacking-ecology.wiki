@@ -1,4 +1,4 @@
-## Hacking Ecology
+# Hacking Ecology
 Portable, Open and Rock-Solid Devices for Environmental Monitoring
 
 ## Description   
