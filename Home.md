@@ -1,5 +1,5 @@
 ## Hack Ecology
-Portable, open and rock-solid devices for environmental monitoring
+Portable, Open and Rock-Solid Devices for Environmental Monitoring
 
 ## Description   
 The process of fencing off knowledge had limited science inside institutional walls and deprived society of participation in the knowledge dynamics and creation. Nevertheless this deprivation concerns to the very basic aspects associated to this: an ecological alienation with the loss of contact with the surrounded environment. On the other hand, the research institutes have experienced a gradual centralization of lab equipment in which, mainly when we talk about the global south, represents a barrier of access  (both economic and geographic).  
